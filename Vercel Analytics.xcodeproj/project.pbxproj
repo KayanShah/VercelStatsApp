@@ -7,12 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		58C809692F8EE21A002F5B74 /* VercelAnalyticsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58C809682F8EE219002F5B74 /* VercelAnalyticsApp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		58C8094A2F8EE04F002F5B74 /* Vercel Analytics.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Vercel Analytics.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		58C809682F8EE219002F5B74 /* VercelAnalyticsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VercelAnalyticsApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -37,7 +35,6 @@
 		58C809412F8EE04F002F5B74 = {
 			isa = PBXGroup;
 			children = (
-				58C809682F8EE219002F5B74 /* VercelAnalyticsApp.swift */,
 				58C8094C2F8EE04F002F5B74 /* Vercel Analytics */,
 				58C8094B2F8EE04F002F5B74 /* Products */,
 			);
@@ -126,7 +123,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				58C809692F8EE21A002F5B74 /* VercelAnalyticsApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
